@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Love Animation</title>
+
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            padding-top: 40px;
+        }
+
+        video {
+            width: 80%;
+            max-width: 400px;
+            margin-bottom: 20px;
+        }
+
+        .animate {
+            animation: fadeUp 2s ease-in-out;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- FIRST VIDEO -->
+    <video controls class="animate">
+        <source src="video1.mp4" type="video/mp4">
+    </video>
+
+    <!-- TEXT -->
+    <h1 class="animate">Do you love me Mukundhaaa</h1>
+
+    <br><br>
+
+    <!-- SECOND VIDEO -->
+    <video controls class="animate">
+        <source src="video2.mp4" type="video/mp4">
+    </video>
+
+    <!-- TEXT -->
+    <h2 class="animate">I know</h2>
+
+</body>
+</html>
